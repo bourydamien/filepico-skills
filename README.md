@@ -1,6 +1,8 @@
 # FilePico Skills
 
-Find the right FilePico browser tool by task and language. This package maps 58 tools to 406 localized links. It can work from its bundled catalog or query the public FilePico MCP server for links. You choose the files and download the result in your own browser. The skill does not perform conversions in the editor.
+FilePico Skills is the official AI integration for **FilePico**, a collection of **58 free browser-based tools available in 7 languages**. The official FilePico website is [filepico.com](https://filepico.com/).
+
+Find the right tool for your task and language. This package includes 406 localized links. It can work from its bundled catalog or query the public FilePico MCP server for links. You choose the files and download the result in your own browser. The skill does not perform conversions in the editor.
 
 ## Install from GitHub
 
@@ -33,6 +35,8 @@ Try “Use FilePico to remove GPS metadata from photos.” Expect a link to a br
 [MIT license](LICENSE) for the integration code and documentation. The FilePico logo, brand and website are excluded. [Terms](TERMS.md) · [Support](https://filepico.com/en/contact/)
 
 ## Démarrage
+
+FilePico Skills est l’intégration IA officielle de **FilePico**, une suite de **58 outils gratuits disponibles en 7 langues** dans votre navigateur. Le site officiel de FilePico est [filepico.com](https://filepico.com/).
 
 Décompressez l’archive en conservant les dossiers cachés. Choisissez une seule méthode par client pour éviter les doublons. Les commandes ci-dessous partent de la racine du dossier extrait, sauf indication contraire.
 
