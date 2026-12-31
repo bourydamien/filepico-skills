@@ -1,6 +1,6 @@
 {
   "name": "filepico",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find a browser tool for local file processing in seven languages.",
   "author": {
     "name": "Damien Boury"
@@ -10,8 +10,24 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "FilePico",
-    "shortDescription": "Find a browser tool for local file processing in seven languages.",
+    "shortDescription": "Find local file tools",
     "category": "Productivity",
-    "logo": "./.claude-plugin/icon.png"
-  }
+    "logo": "./.claude-plugin/icon.png",
+    "longDescription": "Find the right FilePico browser tool for PDF, photo, video, text or data tasks in seven languages. Get a direct link and choose the file in your browser. The plugin does not accept or process files in chat.",
+    "developerName": "Damien Boury",
+    "capabilities": [],
+    "websiteURL": "https://filepico.com/",
+    "supportURL": "https://filepico.com/en/contact/",
+    "privacyPolicyURL": "https://filepico.com/en/privacy/",
+    "termsOfServiceURL": "https://github.com/bourydamien/filepico-skills/blob/main/TERMS.md",
+    "composerIcon": "./.claude-plugin/icon.png",
+    "defaultPrompt": [
+      "Find a tool to merge PDF files locally.",
+      "Comment retirer les données GPS de photos ?",
+      "How can I resize images in batches?"
+    ],
+    "brandColor": "#B44827"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/bourydamien/filepico-skills"
 }

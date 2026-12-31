@@ -1,6 +1,6 @@
 {
   "name": "filepico",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find a browser tool for local file processing in seven languages.",
   "author": {
     "name": "Damien Boury"
@@ -8,5 +8,7 @@
   "homepage": "https://filepico.com/",
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
-  "logo": "./.claude-plugin/icon.png"
+  "logo": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "repository": "https://github.com/bourydamien/filepico-skills"
 }

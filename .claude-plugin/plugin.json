@@ -1,10 +1,15 @@
 {
   "name": "filepico",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find a browser tool for local file processing in seven languages.",
   "author": {
     "name": "Damien Boury"
   },
   "homepage": "https://filepico.com/",
-  "privacyPolicyUrl": "https://filepico.com/en/privacy/"
+  "privacyPolicyUrl": "https://filepico.com/en/privacy/",
+  "license": "MIT",
+  "repository": "https://github.com/bourydamien/filepico-skills",
+  "supportUrl": "https://filepico.com/en/contact/",
+  "termsOfServiceUrl": "https://github.com/bourydamien/filepico-skills/blob/main/TERMS.md",
+  "documentationUrl": "https://github.com/bourydamien/filepico-skills#readme"
 }

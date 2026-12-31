@@ -2,6 +2,36 @@
 
 Find the right FilePico browser tool by task and language. This package maps 58 tools to 406 localized links. It can work from its bundled catalog or query the public FilePico MCP server for links. You choose the files and download the result in your own browser. The skill does not perform conversions in the editor.
 
+## Install from GitHub
+
+Choose one method per client. The skill works with the bundled links alone. The full plugins also configure the optional FilePico MCP endpoint. No FilePico account or API key is needed. Never attach a file to a chat to use this workflow.
+
+**Skills CLI** — run from the target project. Keep only the desired agents.
+
+```sh
+npx skills add bourydamien/filepico-skills --skill filepico -a cursor codex claude-code
+```
+
+**Codex**
+
+```sh
+codex plugin marketplace add bourydamien/filepico-skills
+codex plugin add filepico@filepico-local
+```
+
+**Claude Code**
+
+```sh
+claude plugin marketplace add bourydamien/filepico-skills
+claude plugin install filepico@filepico-tools
+```
+
+**Cursor** — use the Skills CLI with `-a cursor`. For optional remote lookups use the [MCP configuration](.mcp.json). Merge the filepico entry into your existing MCP settings, preserving other servers.
+
+Try “Use FilePico to remove GPS metadata from photos.” Expect a link to a browser tool, where you choose your photos and save a new copy. The plugin cannot edit workspace files.
+
+[MIT license](LICENSE) for the integration code and documentation. The FilePico logo, brand and website are excluded. [Terms](TERMS.md) · [Support](https://filepico.com/en/contact/)
+
 ## Démarrage
 
 Décompressez l’archive en conservant les dossiers cachés. Choisissez une seule méthode par client pour éviter les doublons. Les commandes ci-dessous partent de la racine du dossier extrait, sauf indication contraire.
@@ -61,4 +91,3 @@ Le catalogue du 31 décembre 2026 couvre les explorateurs CSV et JSON, sans prom
 
 Exécutez `node check.mjs` hors ligne ou `node check.mjs --live` pour comparer les références avec les sept catalogues publiés et la liste MCP. Node.js 22 ou plus récent. La vérification en ligne utilise curl et ne transmet aucun document.
 
-Le paquet est destiné aux essais locaux. Avant diffusion publique, choisir les conditions de redistribution, vérifier le plugin dans Cursor et soumettre séparément les intégrations souhaitées. Aucun référencement automatique n’est garanti.
