@@ -1,0 +1,234 @@
+{
+  "vectorize": {
+    "title": "Vectorizează o imagine PNG sau JPG în SVG",
+    "url": "https://filepico.com/ro/tools/vectorizeaza-imagine-svg/"
+  },
+  "videotext": {
+    "title": "Adaugă text la un videoclip",
+    "url": "https://filepico.com/ro/tools/adauga-text-video/"
+  },
+  "videointro": {
+    "title": "Adaugă o introducere la un videoclip",
+    "url": "https://filepico.com/ro/tools/adauga-introducere-video/"
+  },
+  "pdftables": {
+    "title": "Recuperează tabelele din PDF",
+    "url": "https://filepico.com/ro/tools/extrage-tabele-pdf/"
+  },
+  "booklet": {
+    "title": "Pune broșura scanată în ordinea de citire",
+    "url": "https://filepico.com/ro/tools/brosura-scanata-in-ordine/"
+  },
+  "bundle": {
+    "title": "Creează un dosar PDF cu documente justificative",
+    "url": "https://filepico.com/ro/tools/creeaza-dosar-pdf-justificativ/"
+  },
+  "pdfpreflight": {
+    "title": "Verifică un PDF înainte de trimitere",
+    "url": "https://filepico.com/ro/tools/verifica-pdf-inainte-de-trimitere/"
+  },
+  "photocalendar": {
+    "title": "Creează un calendar foto personalizat",
+    "url": "https://filepico.com/ro/tools/calendar-foto-personalizat/"
+  },
+  "photosvideo": {
+    "title": "Creează un videoclip din fotografii",
+    "url": "https://filepico.com/ro/tools/creeaza-video-din-fotografii/"
+  },
+  "videoformats": {
+    "title": "Adaptează un videoclip pentru rețelele sociale",
+    "url": "https://filepico.com/ro/tools/adapteaza-video-retele-sociale/"
+  },
+  "videomute": {
+    "title": "Elimină sunetul dintr-un videoclip",
+    "url": "https://filepico.com/ro/tools/elimina-sunet-video/"
+  },
+  "videocompress": {
+    "title": "Comprimă un videoclip",
+    "url": "https://filepico.com/ro/tools/comprima-video/"
+  },
+  "photoprivacy": {
+    "title": "Elimină metadatele unei fotografii",
+    "url": "https://filepico.com/ro/tools/elimina-metadate-foto/"
+  },
+  "heicimages": {
+    "title": "Convertește HEIC în JPG sau PNG (iPhone)",
+    "url": "https://filepico.com/ro/tools/converteste-heic-jpg-png/"
+  },
+  "webpimages": {
+    "title": "Convertește WebP în JPG sau PNG",
+    "url": "https://filepico.com/ro/tools/converteste-webp-jpg-png/"
+  },
+  "postcards": {
+    "title": "Creează o carte poștală față-verso",
+    "url": "https://filepico.com/ro/tools/creeaza-carte-postala/"
+  },
+  "stamp": {
+    "title": "Creează o ștampilă",
+    "url": "https://filepico.com/ro/tools/creeaza-stampila/"
+  },
+  "pdfcompress": {
+    "title": "Micșorează un PDF scanat",
+    "url": "https://filepico.com/ro/tools/comprima-pdf-scanat/"
+  },
+  "svgcompress": {
+    "title": "Micșorează un SVG",
+    "url": "https://filepico.com/ro/tools/optimizeaza-svg/"
+  },
+  "maskimage": {
+    "title": "Ascunde informații într-o imagine sau într-un PDF",
+    "url": "https://filepico.com/ro/tools/ascunde-informatii-imagine/"
+  },
+  "collage": {
+    "title": "Combină fotografii într-o singură imagine",
+    "url": "https://filepico.com/ro/tools/combina-fotografii/"
+  },
+  "compressimages": {
+    "title": "Comprimă imagini",
+    "url": "https://filepico.com/ro/tools/comprima-imagini/"
+  },
+  "htmltext": {
+    "title": "Elimină etichetele HTML",
+    "url": "https://filepico.com/ro/tools/html-in-text/"
+  },
+  "giftcards": {
+    "title": "Creează cartonașe cu mesaje",
+    "url": "https://filepico.com/ro/tools/creeaza-cartonase-mesaje/"
+  },
+  "bookmarks": {
+    "title": "Creează semne de carte",
+    "url": "https://filepico.com/ro/tools/creeaza-semne-carte/"
+  },
+  "vintagelabels": {
+    "title": "Creează etichete vintage",
+    "url": "https://filepico.com/ro/tools/creeaza-etichete-vintage/"
+  },
+  "signpdf": {
+    "title": "Adaugă o semnătură sau o ștampilă într-un PDF",
+    "url": "https://filepico.com/ro/tools/adauga-semnatura-pdf/"
+  },
+  "markdownpdf": {
+    "title": "Convertește Markdown în PDF sau HTML",
+    "url": "https://filepico.com/ro/tools/converteste-markdown-pdf/"
+  },
+  "markdownhtml": {
+    "title": "Markdown în HTML sau PDF",
+    "url": "https://filepico.com/ro/tools/converteste-markdown-html/"
+  },
+  "epubpdf": {
+    "title": "Convertește EPUB în PDF",
+    "url": "https://filepico.com/ro/tools/converteste-epub-pdf/"
+  },
+  "qrcode": {
+    "title": "Creează un cod QR",
+    "url": "https://filepico.com/ro/tools/creeaza-cod-qr/"
+  },
+  "watermark": {
+    "title": "Adaugă un filigran pe fotografii",
+    "url": "https://filepico.com/ro/tools/filigran-fotografii/"
+  },
+  "numberpdf": {
+    "title": "Numerotează paginile unui PDF",
+    "url": "https://filepico.com/ro/tools/numeroteaza-pagini-pdf/"
+  },
+  "videoaudio": {
+    "title": "Extrage sunetul dintr-un videoclip",
+    "url": "https://filepico.com/ro/tools/extrage-audio-video/"
+  },
+  "photocrop": {
+    "title": "Decupează și redimensionează o fotografie",
+    "url": "https://filepico.com/ro/tools/decupeaza-redimensioneaza-foto/"
+  },
+  "textdiff": {
+    "title": "Compară două texte",
+    "url": "https://filepico.com/ro/tools/compara-doua-texte/"
+  },
+  "subtext": {
+    "title": "Transformă subtitrările în text",
+    "url": "https://filepico.com/ro/tools/subtitrari-in-text/"
+  },
+  "subshift": {
+    "title": "Decalează subtitrările",
+    "url": "https://filepico.com/ro/tools/decaleaza-subtitrari/"
+  },
+  "subconvert": {
+    "title": "Convertește SRT în VTT sau VTT în SRT",
+    "url": "https://filepico.com/ro/tools/converteste-srt-vtt/"
+  },
+  "duplex": {
+    "title": "Combină scanările față-verso",
+    "url": "https://filepico.com/ro/tools/combina-scanari-fata-verso/"
+  },
+  "contactsheet": {
+    "title": "Creează o planșă de contact",
+    "url": "https://filepico.com/ro/tools/plansa-contact-imagini/"
+  },
+  "cbzpdf": {
+    "title": "Convertește CBZ în PDF",
+    "url": "https://filepico.com/ro/tools/cbz-in-pdf/"
+  },
+  "djvupdf": {
+    "title": "Convertește DjVu în PDF",
+    "url": "https://filepico.com/ro/tools/djvu-in-pdf/"
+  },
+  "datacsv": {
+    "title": "Explorează un fișier CSV sau TSV",
+    "url": "https://filepico.com/ro/tools/exploreaza-csv-tsv/"
+  },
+  "datajson": {
+    "title": "Explorează un fișier JSON sau JSONL",
+    "url": "https://filepico.com/ro/tools/exploreaza-json-jsonl/"
+  },
+  "organize": {
+    "title": "Organizează paginile unui PDF",
+    "url": "https://filepico.com/ro/tools/organizeaza-pagini-pdf/"
+  },
+  "merge": {
+    "title": "Combină fișiere PDF",
+    "url": "https://filepico.com/ro/tools/combina-pdf/"
+  },
+  "split": {
+    "title": "Împarte un PDF în două fișiere",
+    "url": "https://filepico.com/ro/tools/imparte-pdf/"
+  },
+  "extract": {
+    "title": "Extrage pagini dintr-un PDF",
+    "url": "https://filepico.com/ro/tools/extrage-pagini-pdf/"
+  },
+  "remove": {
+    "title": "Elimină pagini dintr-un PDF",
+    "url": "https://filepico.com/ro/tools/elimina-pagini-pdf/"
+  },
+  "rotate": {
+    "title": "Rotește paginile unui PDF",
+    "url": "https://filepico.com/ro/tools/roteste-pagini-pdf/"
+  },
+  "perpage": {
+    "title": "Un fișier PDF pentru fiecare pagină",
+    "url": "https://filepico.com/ro/tools/pdf-pentru-fiecare-pagina/"
+  },
+  "spread": {
+    "title": "Împarte paginile duble ale unui PDF",
+    "url": "https://filepico.com/ro/tools/imparte-pagini-scanate/"
+  },
+  "tickets": {
+    "title": "Separă bonurile fiscale scanate",
+    "url": "https://filepico.com/ro/tools/separa-bonuri-fiscale/"
+  },
+  "imagepdf": {
+    "title": "Transformă imaginile în PDF",
+    "url": "https://filepico.com/ro/tools/imagini-in-pdf/"
+  },
+  "pdfimages": {
+    "title": "Transformă paginile PDF în imagini",
+    "url": "https://filepico.com/ro/tools/pdf-in-imagini/"
+  },
+  "resizeimages": {
+    "title": "Redimensionează imagini",
+    "url": "https://filepico.com/ro/tools/redimensioneaza-imagini/"
+  },
+  "convertimages": {
+    "title": "Convertește imagini JPG, PNG și WebP",
+    "url": "https://filepico.com/ro/tools/converteste-imagini/"
+  }
+}

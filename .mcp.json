@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "filepico": {
+      "type": "http",
+      "url": "https://filepico.com/mcp"
+    }
+  }
+}

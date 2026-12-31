@@ -1,0 +1,234 @@
+{
+  "vectorize": {
+    "title": "PNG of JPG omzetten naar SVG",
+    "url": "https://filepico.com/nl/tools/afbeelding-vectoriseren-svg/"
+  },
+  "videotext": {
+    "title": "Tekst aan een video toevoegen",
+    "url": "https://filepico.com/nl/tools/tekst-aan-video-toevoegen/"
+  },
+  "videointro": {
+    "title": "Een introafbeelding aan je video toevoegen",
+    "url": "https://filepico.com/nl/tools/intro-afbeelding-video/"
+  },
+  "pdftables": {
+    "title": "Tabellen uit een PDF halen",
+    "url": "https://filepico.com/nl/tools/tabellen-uit-pdf-halen/"
+  },
+  "booklet": {
+    "title": "Een gescand boekje in leesvolgorde zetten",
+    "url": "https://filepico.com/nl/tools/gescand-boekje-herstellen/"
+  },
+  "bundle": {
+    "title": "Een PDF-dossier maken",
+    "url": "https://filepico.com/nl/tools/pdf-dossier-maken/"
+  },
+  "pdfpreflight": {
+    "title": "Een PDF controleren voor verzending",
+    "url": "https://filepico.com/nl/tools/pdf-controleren/"
+  },
+  "photocalendar": {
+    "title": "Maak je eigen fotokalender",
+    "url": "https://filepico.com/nl/tools/persoonlijke-fotokalender-maken/"
+  },
+  "photosvideo": {
+    "title": "Een video maken van foto’s",
+    "url": "https://filepico.com/nl/tools/video-maken-van-fotos/"
+  },
+  "videoformats": {
+    "title": "Een video passend maken voor sociale media",
+    "url": "https://filepico.com/nl/tools/videoformaat-aanpassen/"
+  },
+  "videomute": {
+    "title": "Geluid uit een video verwijderen",
+    "url": "https://filepico.com/nl/tools/geluid-uit-video-verwijderen/"
+  },
+  "videocompress": {
+    "title": "Een video comprimeren",
+    "url": "https://filepico.com/nl/tools/video-comprimeren/"
+  },
+  "photoprivacy": {
+    "title": "Metadata uit foto’s verwijderen",
+    "url": "https://filepico.com/nl/tools/metadata-fotos-verwijderen/"
+  },
+  "heicimages": {
+    "title": "HEIC omzetten naar JPG of PNG",
+    "url": "https://filepico.com/nl/tools/heic-naar-jpg-png/"
+  },
+  "webpimages": {
+    "title": "WebP omzetten naar JPG of PNG",
+    "url": "https://filepico.com/nl/tools/webp-naar-jpg-png/"
+  },
+  "postcards": {
+    "title": "Een dubbelzijdige ansichtkaart maken",
+    "url": "https://filepico.com/nl/tools/dubbelzijdige-ansichtkaart-maken/"
+  },
+  "stamp": {
+    "title": "Een eigen stempel maken",
+    "url": "https://filepico.com/nl/tools/stempel-maken/"
+  },
+  "pdfcompress": {
+    "title": "Een gescande PDF comprimeren",
+    "url": "https://filepico.com/nl/tools/gescande-pdf-comprimeren/"
+  },
+  "svgcompress": {
+    "title": "Een SVG-bestand verkleinen",
+    "url": "https://filepico.com/nl/tools/svg-verkleinen/"
+  },
+  "maskimage": {
+    "title": "Gegevens op een afbeelding of PDF afschermen",
+    "url": "https://filepico.com/nl/tools/gegevens-onleesbaar-maken/"
+  },
+  "collage": {
+    "title": "Foto’s samenvoegen tot een collage",
+    "url": "https://filepico.com/nl/tools/fotocollage-maken/"
+  },
+  "compressimages": {
+    "title": "JPG- en PNG-afbeeldingen comprimeren",
+    "url": "https://filepico.com/nl/tools/jpg-png-comprimeren/"
+  },
+  "htmltext": {
+    "title": "HTML omzetten naar tekst",
+    "url": "https://filepico.com/nl/tools/html-naar-tekst/"
+  },
+  "giftcards": {
+    "title": "Kaartjes en briefjes maken om af te drukken",
+    "url": "https://filepico.com/nl/tools/kaartjes-maken/"
+  },
+  "bookmarks": {
+    "title": "Boekenleggers maken om af te drukken",
+    "url": "https://filepico.com/nl/tools/boekenleggers-maken/"
+  },
+  "vintagelabels": {
+    "title": "Vintage etiketten maken",
+    "url": "https://filepico.com/nl/tools/vintage-etiketten-maken/"
+  },
+  "signpdf": {
+    "title": "Een handtekening of stempel op een PDF zetten",
+    "url": "https://filepico.com/nl/tools/pdf-ondertekenen/"
+  },
+  "markdownpdf": {
+    "title": "Markdown omzetten naar PDF of HTML",
+    "url": "https://filepico.com/nl/tools/markdown-naar-pdf/"
+  },
+  "markdownhtml": {
+    "title": "Markdown omzetten naar HTML of PDF",
+    "url": "https://filepico.com/nl/tools/markdown-naar-html/"
+  },
+  "epubpdf": {
+    "title": "EPUB omzetten naar PDF",
+    "url": "https://filepico.com/nl/tools/epub-naar-pdf/"
+  },
+  "qrcode": {
+    "title": "Een QR-code maken",
+    "url": "https://filepico.com/nl/tools/qr-code-maken/"
+  },
+  "watermark": {
+    "title": "Een watermerk op meerdere foto’s zetten",
+    "url": "https://filepico.com/nl/tools/watermerk-op-fotos/"
+  },
+  "numberpdf": {
+    "title": "Paginanummers aan een PDF toevoegen",
+    "url": "https://filepico.com/nl/tools/paginanummers-pdf/"
+  },
+  "videoaudio": {
+    "title": "Audio uit een video halen",
+    "url": "https://filepico.com/nl/tools/audio-uit-video-halen/"
+  },
+  "photocrop": {
+    "title": "Een foto bijsnijden en het formaat aanpassen",
+    "url": "https://filepico.com/nl/tools/foto-bijsnijden-verkleinen/"
+  },
+  "textdiff": {
+    "title": "Twee teksten of TXT-bestanden vergelijken",
+    "url": "https://filepico.com/nl/tools/teksten-vergelijken/"
+  },
+  "subtext": {
+    "title": "SRT- of VTT-ondertitels omzetten naar tekst",
+    "url": "https://filepico.com/nl/tools/ondertitels-naar-tekst/"
+  },
+  "subshift": {
+    "title": "De timing van SRT- of VTT-ondertitels aanpassen",
+    "url": "https://filepico.com/nl/tools/ondertitels-verschuiven/"
+  },
+  "subconvert": {
+    "title": "SRT omzetten naar VTT en omgekeerd",
+    "url": "https://filepico.com/nl/tools/srt-naar-vtt/"
+  },
+  "duplex": {
+    "title": "Gescande voor- en achterkanten samenvoegen",
+    "url": "https://filepico.com/nl/tools/dubbelzijdige-scans-samenvoegen/"
+  },
+  "contactsheet": {
+    "title": "Een contactblad met foto’s maken als PDF",
+    "url": "https://filepico.com/nl/tools/contactblad-fotos-pdf/"
+  },
+  "cbzpdf": {
+    "title": "CBZ omzetten naar PDF",
+    "url": "https://filepico.com/nl/tools/cbz-naar-pdf/"
+  },
+  "djvupdf": {
+    "title": "DjVu omzetten naar PDF",
+    "url": "https://filepico.com/nl/tools/djvu-naar-pdf/"
+  },
+  "datacsv": {
+    "title": "Een CSV- of TSV-bestand bekijken",
+    "url": "https://filepico.com/nl/tools/csv-tsv-bekijken/"
+  },
+  "datajson": {
+    "title": "Een JSON- of JSONL-bestand bekijken",
+    "url": "https://filepico.com/nl/tools/json-jsonl-bekijken/"
+  },
+  "organize": {
+    "title": "PDF-pagina’s ordenen",
+    "url": "https://filepico.com/nl/tools/pdf-paginas-ordenen/"
+  },
+  "merge": {
+    "title": "PDF-bestanden samenvoegen",
+    "url": "https://filepico.com/nl/tools/pdf-samenvoegen/"
+  },
+  "split": {
+    "title": "Een PDF in twee bestanden splitsen",
+    "url": "https://filepico.com/nl/tools/pdf-splitsen/"
+  },
+  "extract": {
+    "title": "Pagina’s uit een PDF halen",
+    "url": "https://filepico.com/nl/tools/pdf-paginas-extraheren/"
+  },
+  "remove": {
+    "title": "Pagina’s uit een PDF verwijderen",
+    "url": "https://filepico.com/nl/tools/pdf-paginas-verwijderen/"
+  },
+  "rotate": {
+    "title": "PDF-pagina’s draaien",
+    "url": "https://filepico.com/nl/tools/pdf-paginas-draaien/"
+  },
+  "perpage": {
+    "title": "Elke PDF-pagina apart opslaan",
+    "url": "https://filepico.com/nl/tools/pdf-paginas-apart-opslaan/"
+  },
+  "spread": {
+    "title": "Gescande dubbele pagina’s splitsen",
+    "url": "https://filepico.com/nl/tools/dubbele-paginas-splitsen/"
+  },
+  "tickets": {
+    "title": "Gescande bonnen in aparte PDF’s splitsen",
+    "url": "https://filepico.com/nl/tools/gescande-bonnen-splitsen/"
+  },
+  "imagepdf": {
+    "title": "JPG- of PNG-afbeeldingen omzetten naar PDF",
+    "url": "https://filepico.com/nl/tools/jpg-png-naar-pdf/"
+  },
+  "pdfimages": {
+    "title": "PDF-pagina’s omzetten naar afbeeldingen",
+    "url": "https://filepico.com/nl/tools/pdf-naar-afbeeldingen/"
+  },
+  "resizeimages": {
+    "title": "Het formaat van meerdere afbeeldingen aanpassen",
+    "url": "https://filepico.com/nl/tools/afbeeldingen-formaat-aanpassen/"
+  },
+  "convertimages": {
+    "title": "JPG omzetten naar PNG en omgekeerd",
+    "url": "https://filepico.com/nl/tools/jpg-png-omzetten/"
+  }
+}

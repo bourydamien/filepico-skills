@@ -1,0 +1,234 @@
+{
+  "vectorize": {
+    "title": "Vektorizuj PNG ili JPG sliku u SVG",
+    "url": "https://filepico.com/sr/tools/vektorizuj-sliku-svg/"
+  },
+  "videotext": {
+    "title": "Dodaj tekst u video",
+    "url": "https://filepico.com/sr/tools/dodaj-tekst-videu/"
+  },
+  "videointro": {
+    "title": "Dodaj uvodnu sliku u video",
+    "url": "https://filepico.com/sr/tools/dodaj-uvodnu-sliku-videu/"
+  },
+  "pdftables": {
+    "title": "Preuzmi tabele iz PDF-a",
+    "url": "https://filepico.com/sr/tools/izdvoji-pdf-tabele/"
+  },
+  "booklet": {
+    "title": "Vrati skeniranu brošuru u redosled čitanja",
+    "url": "https://filepico.com/sr/tools/vrati-skeniranu-brosuru-u-redosled/"
+  },
+  "bundle": {
+    "title": "Napravi PDF dosije sa dokumentima",
+    "url": "https://filepico.com/sr/tools/napravi-pdf-dosije-dokumenata/"
+  },
+  "pdfpreflight": {
+    "title": "Proveri PDF pre slanja",
+    "url": "https://filepico.com/sr/tools/proveri-pdf-pre-slanja/"
+  },
+  "photocalendar": {
+    "title": "Napravi svoj foto-kalendar",
+    "url": "https://filepico.com/sr/tools/personalizovani-foto-kalendar/"
+  },
+  "photosvideo": {
+    "title": "Napravi video od fotografija",
+    "url": "https://filepico.com/sr/tools/napravi-video-od-fotografija/"
+  },
+  "videoformats": {
+    "title": "Prilagodi video društvenim mrežama",
+    "url": "https://filepico.com/sr/tools/prilagodi-video-drustvenim-mrezama/"
+  },
+  "videomute": {
+    "title": "Ukloni zvuk iz videa",
+    "url": "https://filepico.com/sr/tools/ukloni-zvuk-iz-videa/"
+  },
+  "videocompress": {
+    "title": "Smanji veličinu videa",
+    "url": "https://filepico.com/sr/tools/smanji-video/"
+  },
+  "photoprivacy": {
+    "title": "Ukloni metapodatke sa fotografije",
+    "url": "https://filepico.com/sr/tools/ukloni-metapodatke-fotografije/"
+  },
+  "heicimages": {
+    "title": "Pretvori HEIC u JPG ili PNG (iPhone)",
+    "url": "https://filepico.com/sr/tools/heic-u-jpg-png/"
+  },
+  "webpimages": {
+    "title": "Pretvori WebP u JPG ili PNG",
+    "url": "https://filepico.com/sr/tools/webp-u-jpg-png/"
+  },
+  "postcards": {
+    "title": "Napravi dvostranu razglednicu",
+    "url": "https://filepico.com/sr/tools/napravi-razglednicu/"
+  },
+  "stamp": {
+    "title": "Napravi svoj pečat",
+    "url": "https://filepico.com/sr/tools/napravi-pecat/"
+  },
+  "pdfcompress": {
+    "title": "Smanji veličinu skeniranog PDF dokumenta",
+    "url": "https://filepico.com/sr/tools/kompresuj-skenirani-pdf/"
+  },
+  "svgcompress": {
+    "title": "Smanji veličinu SVG fajla",
+    "url": "https://filepico.com/sr/tools/smanji-svg/"
+  },
+  "maskimage": {
+    "title": "Sakrij podatke na slici ili u PDF-u",
+    "url": "https://filepico.com/sr/tools/sakrij-podatke-na-slici/"
+  },
+  "collage": {
+    "title": "Spoji više fotografija u jednu sliku",
+    "url": "https://filepico.com/sr/tools/spoji-fotografije/"
+  },
+  "compressimages": {
+    "title": "Smanji veličinu JPG ili PNG slika",
+    "url": "https://filepico.com/sr/tools/kompresuj-slike/"
+  },
+  "htmltext": {
+    "title": "HTML u tekst",
+    "url": "https://filepico.com/sr/tools/html-u-tekst/"
+  },
+  "giftcards": {
+    "title": "Napravi kartice i poruke za štampanje",
+    "url": "https://filepico.com/sr/tools/napravi-kartice-i-poruke/"
+  },
+  "bookmarks": {
+    "title": "Napravi obeleživače za knjige za štampanje",
+    "url": "https://filepico.com/sr/tools/napravi-obelezivace-za-knjige/"
+  },
+  "vintagelabels": {
+    "title": "Napravi vintage etikete",
+    "url": "https://filepico.com/sr/tools/napravi-vintage-etikete/"
+  },
+  "signpdf": {
+    "title": "Dodaj potpis ili pečat na PDF",
+    "url": "https://filepico.com/sr/tools/dodaj-potpis-na-pdf/"
+  },
+  "markdownpdf": {
+    "title": "Pretvori Markdown u PDF ili HTML",
+    "url": "https://filepico.com/sr/tools/markdown-u-pdf/"
+  },
+  "markdownhtml": {
+    "title": "Markdown u HTML ili PDF",
+    "url": "https://filepico.com/sr/tools/markdown-u-html/"
+  },
+  "epubpdf": {
+    "title": "Pretvori EPUB u PDF",
+    "url": "https://filepico.com/sr/tools/epub-u-pdf/"
+  },
+  "qrcode": {
+    "title": "Napravi QR kod",
+    "url": "https://filepico.com/sr/tools/napravi-qr-kod/"
+  },
+  "watermark": {
+    "title": "Dodaj ime ili logo na fotografije",
+    "url": "https://filepico.com/sr/tools/dodaj-ime-logo-fotografijama/"
+  },
+  "numberpdf": {
+    "title": "Numeriši PDF stranice",
+    "url": "https://filepico.com/sr/tools/numerisi-pdf-stranice/"
+  },
+  "videoaudio": {
+    "title": "Izdvoji zvuk iz videa",
+    "url": "https://filepico.com/sr/tools/izdvoji-zvuk-iz-videa/"
+  },
+  "photocrop": {
+    "title": "Iseci fotografiju i promeni joj veličinu",
+    "url": "https://filepico.com/sr/tools/iseci-promeni-velicinu-fotografije/"
+  },
+  "textdiff": {
+    "title": "Uporedi dva teksta ili TXT fajla",
+    "url": "https://filepico.com/sr/tools/uporedi-dva-teksta/"
+  },
+  "subtext": {
+    "title": "Pretvori SRT ili VTT titlove u tekst",
+    "url": "https://filepico.com/sr/tools/titlovi-u-tekst/"
+  },
+  "subshift": {
+    "title": "Pomeri vremenske oznake SRT ili VTT titlova",
+    "url": "https://filepico.com/sr/tools/pomeri-titlove/"
+  },
+  "subconvert": {
+    "title": "Pretvori SRT u VTT ili VTT u SRT",
+    "url": "https://filepico.com/sr/tools/pretvori-srt-vtt/"
+  },
+  "duplex": {
+    "title": "Spoji prednje i zadnje strane PDF-a naizmenično",
+    "url": "https://filepico.com/sr/tools/spoji-prednje-zadnje-strane/"
+  },
+  "contactsheet": {
+    "title": "Napravi pregledni list fotografija u PDF formatu",
+    "url": "https://filepico.com/sr/tools/napravi-pregledni-list-fotografija/"
+  },
+  "cbzpdf": {
+    "title": "Pretvori CBZ u PDF",
+    "url": "https://filepico.com/sr/tools/cbz-u-pdf/"
+  },
+  "djvupdf": {
+    "title": "Pretvori DjVu u PDF",
+    "url": "https://filepico.com/sr/tools/djvu-u-pdf/"
+  },
+  "datacsv": {
+    "title": "Istraži CSV ili TSV fajl",
+    "url": "https://filepico.com/sr/tools/istrazi-csv-tsv/"
+  },
+  "datajson": {
+    "title": "Istraži JSON ili JSONL fajl",
+    "url": "https://filepico.com/sr/tools/istrazi-json-jsonl/"
+  },
+  "organize": {
+    "title": "Organizuj stranice PDF-a",
+    "url": "https://filepico.com/sr/tools/organizuj-stranice-pdf-a/"
+  },
+  "merge": {
+    "title": "Spoji PDF dokumente",
+    "url": "https://filepico.com/sr/tools/spoji-pdf/"
+  },
+  "split": {
+    "title": "Podeli PDF na dva fajla",
+    "url": "https://filepico.com/sr/tools/podeli-pdf-na-dva-fajla/"
+  },
+  "extract": {
+    "title": "Izdvoji stranice iz PDF-a",
+    "url": "https://filepico.com/sr/tools/izdvoji-stranice-pdf/"
+  },
+  "remove": {
+    "title": "Ukloni stranice iz PDF-a",
+    "url": "https://filepico.com/sr/tools/ukloni-stranice-pdf/"
+  },
+  "rotate": {
+    "title": "Rotiraj stranice PDF-a",
+    "url": "https://filepico.com/sr/tools/rotiraj-stranice-pdf/"
+  },
+  "perpage": {
+    "title": "Podeli PDF na jedan fajl po stranici",
+    "url": "https://filepico.com/sr/tools/jedan-pdf-po-stranici/"
+  },
+  "spread": {
+    "title": "Podeli dvostruke PDF stranice",
+    "url": "https://filepico.com/sr/tools/podeli-dvostruke-pdf-stranice/"
+  },
+  "tickets": {
+    "title": "Razdvoji račune sa skena",
+    "url": "https://filepico.com/sr/tools/razdvoji-racune-sa-skena/"
+  },
+  "imagepdf": {
+    "title": "Pretvori JPG ili PNG slike u PDF",
+    "url": "https://filepico.com/sr/tools/slike-u-pdf/"
+  },
+  "pdfimages": {
+    "title": "Pretvori PDF stranice u JPG ili PNG",
+    "url": "https://filepico.com/sr/tools/pdf-u-slike/"
+  },
+  "resizeimages": {
+    "title": "Promeni dimenzije JPG ili PNG slika",
+    "url": "https://filepico.com/sr/tools/promeni-dimenzije-slika/"
+  },
+  "convertimages": {
+    "title": "Pretvori JPG slike u PNG ili PNG u JPG",
+    "url": "https://filepico.com/sr/tools/pretvori-jpg-png/"
+  }
+}

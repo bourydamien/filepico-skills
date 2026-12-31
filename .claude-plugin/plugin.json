@@ -1,0 +1,10 @@
+{
+  "name": "filepico",
+  "version": "1.0.0",
+  "description": "Find a browser tool for local file processing in seven languages.",
+  "author": {
+    "name": "Damien Boury"
+  },
+  "homepage": "https://filepico.com/",
+  "privacyPolicyUrl": "https://filepico.com/en/privacy/"
+}

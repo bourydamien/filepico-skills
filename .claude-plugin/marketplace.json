@@ -1,0 +1,16 @@
+{
+  "name": "filepico-tools",
+  "owner": {
+    "name": "Damien Boury"
+  },
+  "plugins": [
+    {
+      "name": "filepico",
+      "source": "./",
+      "description": "Find a browser tool for local file processing in seven languages."
+    }
+  ],
+  "metadata": {
+    "description": "Find a browser tool for local file processing in seven languages."
+  }
+}

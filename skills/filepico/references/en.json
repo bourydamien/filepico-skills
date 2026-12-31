@@ -1,0 +1,234 @@
+{
+  "vectorize": {
+    "title": "Vectorize a PNG or JPG image to SVG",
+    "url": "https://filepico.com/en/tools/vectorize-image-to-svg/"
+  },
+  "videotext": {
+    "title": "Add text to a video",
+    "url": "https://filepico.com/en/tools/add-text-video/"
+  },
+  "videointro": {
+    "title": "Add an intro image to a video",
+    "url": "https://filepico.com/en/tools/add-intro-image-video/"
+  },
+  "pdftables": {
+    "title": "Recover my PDF tables",
+    "url": "https://filepico.com/en/tools/extract-pdf-tables/"
+  },
+  "booklet": {
+    "title": "Restore my scanned booklet",
+    "url": "https://filepico.com/en/tools/restore-scanned-booklet/"
+  },
+  "bundle": {
+    "title": "Create a PDF document bundle",
+    "url": "https://filepico.com/en/tools/create-pdf-document-bundle/"
+  },
+  "pdfpreflight": {
+    "title": "Check a PDF before sending",
+    "url": "https://filepico.com/en/tools/check-pdf-before-sending/"
+  },
+  "photocalendar": {
+    "title": "Create a custom photo calendar",
+    "url": "https://filepico.com/en/tools/personalized-photo-calendar/"
+  },
+  "photosvideo": {
+    "title": "Make a video from my photos",
+    "url": "https://filepico.com/en/tools/make-video-from-photos/"
+  },
+  "videoformats": {
+    "title": "Resize a video for social media",
+    "url": "https://filepico.com/en/tools/resize-video-social-media/"
+  },
+  "videomute": {
+    "title": "Remove sound from a video",
+    "url": "https://filepico.com/en/tools/remove-audio-from-video/"
+  },
+  "videocompress": {
+    "title": "Compress a video",
+    "url": "https://filepico.com/en/tools/compress-video/"
+  },
+  "photoprivacy": {
+    "title": "Remove metadata from photos",
+    "url": "https://filepico.com/en/tools/remove-photo-metadata/"
+  },
+  "heicimages": {
+    "title": "Convert HEIC to JPG or PNG (iPhone)",
+    "url": "https://filepico.com/en/tools/heic-to-jpg-png/"
+  },
+  "webpimages": {
+    "title": "Convert WebP to JPG or PNG",
+    "url": "https://filepico.com/en/tools/webp-to-jpg-png/"
+  },
+  "postcards": {
+    "title": "Create a double-sided postcard",
+    "url": "https://filepico.com/en/tools/postcard-maker/"
+  },
+  "stamp": {
+    "title": "Create my stamp",
+    "url": "https://filepico.com/en/tools/create-stamp/"
+  },
+  "pdfcompress": {
+    "title": "Compress a scanned PDF",
+    "url": "https://filepico.com/en/tools/compress-scanned-pdf/"
+  },
+  "svgcompress": {
+    "title": "Reduce SVG file size",
+    "url": "https://filepico.com/en/tools/compress-svg/"
+  },
+  "maskimage": {
+    "title": "Hide information on an image or PDF",
+    "url": "https://filepico.com/en/tools/hide-image-information/"
+  },
+  "collage": {
+    "title": "Combine photos into one image",
+    "url": "https://filepico.com/en/tools/photo-collage/"
+  },
+  "compressimages": {
+    "title": "Compress JPG or PNG images",
+    "url": "https://filepico.com/en/tools/compress-images/"
+  },
+  "htmltext": {
+    "title": "HTML to text",
+    "url": "https://filepico.com/en/tools/html-to-text/"
+  },
+  "giftcards": {
+    "title": "Create printable cards and little notes",
+    "url": "https://filepico.com/en/tools/greeting-card-maker/"
+  },
+  "bookmarks": {
+    "title": "Create printable bookmarks",
+    "url": "https://filepico.com/en/tools/printable-bookmark-maker/"
+  },
+  "vintagelabels": {
+    "title": "Create vintage labels",
+    "url": "https://filepico.com/en/tools/vintage-label-maker/"
+  },
+  "signpdf": {
+    "title": "Add a signature or stamp to a PDF",
+    "url": "https://filepico.com/en/tools/add-signature-to-pdf/"
+  },
+  "markdownpdf": {
+    "title": "Convert Markdown to PDF or HTML",
+    "url": "https://filepico.com/en/tools/markdown-to-pdf/"
+  },
+  "markdownhtml": {
+    "title": "Markdown to HTML or PDF",
+    "url": "https://filepico.com/en/tools/markdown-to-html/"
+  },
+  "epubpdf": {
+    "title": "Convert EPUB to PDF",
+    "url": "https://filepico.com/en/tools/epub-to-pdf/"
+  },
+  "videoaudio": {
+    "title": "Extract audio from a video",
+    "url": "https://filepico.com/en/tools/extract-audio-from-video/"
+  },
+  "textdiff": {
+    "title": "Compare two texts or TXT files",
+    "url": "https://filepico.com/en/tools/compare-texts/"
+  },
+  "datacsv": {
+    "title": "Explore a CSV or TSV file",
+    "url": "https://filepico.com/en/tools/explore-csv-tsv/"
+  },
+  "datajson": {
+    "title": "Explore a JSON or JSONL file",
+    "url": "https://filepico.com/en/tools/explore-json-jsonl/"
+  },
+  "duplex": {
+    "title": "Combine scanned fronts and backs",
+    "url": "https://filepico.com/en/tools/combine-fronts-backs/"
+  },
+  "cbzpdf": {
+    "title": "Convert CBZ to PDF",
+    "url": "https://filepico.com/en/tools/cbz-to-pdf/"
+  },
+  "djvupdf": {
+    "title": "Convert DjVu to PDF",
+    "url": "https://filepico.com/en/tools/djvu-to-pdf/"
+  },
+  "imagepdf": {
+    "title": "Convert JPG or PNG images to PDF",
+    "url": "https://filepico.com/en/tools/images-to-pdf/"
+  },
+  "resizeimages": {
+    "title": "Resize a batch of images",
+    "url": "https://filepico.com/en/tools/resize-images/"
+  },
+  "convertimages": {
+    "title": "Convert images between JPG and PNG",
+    "url": "https://filepico.com/en/tools/convert-jpg-png/"
+  },
+  "contactsheet": {
+    "title": "Create a photo contact sheet PDF",
+    "url": "https://filepico.com/en/tools/create-contact-sheet/"
+  },
+  "organize": {
+    "title": "Organise PDF pages",
+    "url": "https://filepico.com/en/tools/organise-pdf-pages/"
+  },
+  "spread": {
+    "title": "Split scanned double pages",
+    "url": "https://filepico.com/en/tools/split-scanned-spreads/"
+  },
+  "pdfimages": {
+    "title": "Convert PDF pages to images",
+    "url": "https://filepico.com/en/tools/pdf-to-images/"
+  },
+  "numberpdf": {
+    "title": "Add page numbers to a PDF",
+    "url": "https://filepico.com/en/tools/number-pdf-pages/"
+  },
+  "merge": {
+    "title": "Merge PDF files",
+    "url": "https://filepico.com/en/tools/merge-pdf/"
+  },
+  "extract": {
+    "title": "Extract PDF pages",
+    "url": "https://filepico.com/en/tools/extract-pdf-pages/"
+  },
+  "remove": {
+    "title": "Remove PDF pages",
+    "url": "https://filepico.com/en/tools/remove-pdf-pages/"
+  },
+  "rotate": {
+    "title": "Rotate PDF pages",
+    "url": "https://filepico.com/en/tools/rotate-pdf-pages/"
+  },
+  "split": {
+    "title": "Split a PDF into two files",
+    "url": "https://filepico.com/en/tools/split-pdf/"
+  },
+  "perpage": {
+    "title": "Save each PDF page separately",
+    "url": "https://filepico.com/en/tools/pdf-per-page/"
+  },
+  "tickets": {
+    "title": "Split scanned receipts into separate PDFs",
+    "url": "https://filepico.com/en/tools/split-scanned-receipts/"
+  },
+  "watermark": {
+    "title": "Add a watermark to a batch of photos",
+    "url": "https://filepico.com/en/tools/watermark-photos/"
+  },
+  "qrcode": {
+    "title": "Create a QR code",
+    "url": "https://filepico.com/en/tools/create-qr-code/"
+  },
+  "photocrop": {
+    "title": "Crop and resize a photo",
+    "url": "https://filepico.com/en/tools/crop-resize-photo/"
+  },
+  "subtext": {
+    "title": "Convert SRT or VTT subtitles to text",
+    "url": "https://filepico.com/en/tools/subtitles-to-text/"
+  },
+  "subshift": {
+    "title": "Shift SRT or VTT subtitle timing",
+    "url": "https://filepico.com/en/tools/shift-subtitle-timing/"
+  },
+  "subconvert": {
+    "title": "Convert SRT to VTT or VTT to SRT",
+    "url": "https://filepico.com/en/tools/convert-srt-vtt/"
+  }
+}

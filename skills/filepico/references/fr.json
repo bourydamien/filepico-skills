@@ -1,0 +1,234 @@
+{
+  "vectorize": {
+    "title": "Vectoriser une image PNG ou JPG en SVG",
+    "url": "https://filepico.com/outils/vectoriser-image-svg/"
+  },
+  "videotext": {
+    "title": "Ajouter du texte à une vidéo",
+    "url": "https://filepico.com/outils/ajouter-texte-video/"
+  },
+  "videointro": {
+    "title": "Ajouter une introduction à une vidéo",
+    "url": "https://filepico.com/outils/ajouter-introduction-video/"
+  },
+  "pdftables": {
+    "title": "Récupérer mes tableaux PDF",
+    "url": "https://filepico.com/outils/recuperer-tableaux-pdf/"
+  },
+  "booklet": {
+    "title": "Remettre mon livret dans l’ordre",
+    "url": "https://filepico.com/outils/remettre-livret-ordre/"
+  },
+  "bundle": {
+    "title": "Créer un dossier justificatif PDF",
+    "url": "https://filepico.com/outils/creer-dossier-justificatif-pdf/"
+  },
+  "pdfpreflight": {
+    "title": "Vérifier un PDF avant envoi",
+    "url": "https://filepico.com/outils/verifier-pdf-avant-envoi/"
+  },
+  "photocalendar": {
+    "title": "Créer un calendrier photo personnalisé",
+    "url": "https://filepico.com/outils/calendrier-photo-personnalise/"
+  },
+  "photosvideo": {
+    "title": "Créer une vidéo avec mes photos",
+    "url": "https://filepico.com/outils/creer-video-photos/"
+  },
+  "videoformats": {
+    "title": "Adapter une vidéo aux réseaux sociaux",
+    "url": "https://filepico.com/outils/adapter-video-reseaux-sociaux/"
+  },
+  "videomute": {
+    "title": "Enlever le son d’une vidéo",
+    "url": "https://filepico.com/outils/enlever-son-video/"
+  },
+  "videocompress": {
+    "title": "Compresser une vidéo",
+    "url": "https://filepico.com/outils/compresser-video/"
+  },
+  "photoprivacy": {
+    "title": "Supprimer les métadonnées d’une photo",
+    "url": "https://filepico.com/outils/supprimer-metadonnees-photo/"
+  },
+  "heicimages": {
+    "title": "Convertir HEIC en JPG ou PNG (iPhone)",
+    "url": "https://filepico.com/outils/convertir-heic-jpg-png/"
+  },
+  "webpimages": {
+    "title": "Convertir un WebP en JPG ou PNG",
+    "url": "https://filepico.com/outils/convertir-webp-jpg-png/"
+  },
+  "postcards": {
+    "title": "Créer une carte postale recto-verso",
+    "url": "https://filepico.com/outils/creer-carte-postale/"
+  },
+  "stamp": {
+    "title": "Créer mon tampon",
+    "url": "https://filepico.com/outils/creer-tampon/"
+  },
+  "pdfcompress": {
+    "title": "Réduire le poids d’un PDF scanné",
+    "url": "https://filepico.com/outils/compresser-pdf-scanne/"
+  },
+  "svgcompress": {
+    "title": "Alléger un SVG",
+    "url": "https://filepico.com/outils/alleger-svg/"
+  },
+  "maskimage": {
+    "title": "Masquer une information sur une image ou un PDF",
+    "url": "https://filepico.com/outils/masquer-informations-image/"
+  },
+  "collage": {
+    "title": "Assembler plusieurs photos en une image",
+    "url": "https://filepico.com/outils/assembler-photos/"
+  },
+  "compressimages": {
+    "title": "Compresser des images JPG ou PNG",
+    "url": "https://filepico.com/outils/compresser-images/"
+  },
+  "htmltext": {
+    "title": "HTML vers texte",
+    "url": "https://filepico.com/outils/html-vers-texte/"
+  },
+  "giftcards": {
+    "title": "Créer des cartes et petits mots à imprimer",
+    "url": "https://filepico.com/outils/creer-cartes-petits-mots/"
+  },
+  "bookmarks": {
+    "title": "Créer des marque-pages à imprimer",
+    "url": "https://filepico.com/outils/creer-marque-pages/"
+  },
+  "vintagelabels": {
+    "title": "Créer des étiquettes vintage",
+    "url": "https://filepico.com/outils/creer-etiquettes-vintage/"
+  },
+  "signpdf": {
+    "title": "Ajouter une signature ou un tampon à un PDF",
+    "url": "https://filepico.com/outils/ajouter-signature-pdf/"
+  },
+  "markdownpdf": {
+    "title": "Convertir Markdown en PDF ou HTML",
+    "url": "https://filepico.com/outils/convertir-markdown-pdf/"
+  },
+  "markdownhtml": {
+    "title": "Markdown vers HTML ou PDF",
+    "url": "https://filepico.com/outils/convertir-markdown-html/"
+  },
+  "epubpdf": {
+    "title": "Convertir un EPUB en PDF",
+    "url": "https://filepico.com/outils/convertir-epub-pdf/"
+  },
+  "qrcode": {
+    "title": "Créer un QR code",
+    "url": "https://filepico.com/outils/creer-qr-code/"
+  },
+  "watermark": {
+    "title": "Ajouter un nom ou un logo sur des photos",
+    "url": "https://filepico.com/outils/filigrane-photos/"
+  },
+  "numberpdf": {
+    "title": "Numéroter les pages d’un PDF",
+    "url": "https://filepico.com/outils/numeroter-pages-pdf/"
+  },
+  "videoaudio": {
+    "title": "Extraire le son d’une vidéo",
+    "url": "https://filepico.com/outils/extraire-audio-video/"
+  },
+  "photocrop": {
+    "title": "Recadrer et redimensionner une photo",
+    "url": "https://filepico.com/outils/recadrer-redimensionner-photo/"
+  },
+  "textdiff": {
+    "title": "Comparer deux textes ou fichiers TXT",
+    "url": "https://filepico.com/outils/comparer-deux-textes/"
+  },
+  "subtext": {
+    "title": "Convertir des sous-titres SRT ou VTT en texte",
+    "url": "https://filepico.com/outils/sous-titres-vers-texte/"
+  },
+  "subshift": {
+    "title": "Décaler des sous-titres SRT ou VTT",
+    "url": "https://filepico.com/outils/decaler-sous-titres/"
+  },
+  "subconvert": {
+    "title": "Convertir SRT en VTT ou VTT en SRT",
+    "url": "https://filepico.com/outils/convertir-srt-vtt/"
+  },
+  "duplex": {
+    "title": "Assembler des PDF recto et verso en alternance",
+    "url": "https://filepico.com/outils/assembler-rectos-versos/"
+  },
+  "contactsheet": {
+    "title": "Créer une planche-contact PDF avec des photos",
+    "url": "https://filepico.com/outils/planche-contact-images/"
+  },
+  "cbzpdf": {
+    "title": "Convertir un CBZ en PDF",
+    "url": "https://filepico.com/outils/cbz-vers-pdf/"
+  },
+  "djvupdf": {
+    "title": "Convertir un DjVu en PDF",
+    "url": "https://filepico.com/outils/djvu-vers-pdf/"
+  },
+  "datacsv": {
+    "title": "Explorer un fichier CSV ou TSV",
+    "url": "https://filepico.com/outils/explorer-csv-tsv/"
+  },
+  "datajson": {
+    "title": "Explorer un fichier JSON ou JSONL",
+    "url": "https://filepico.com/outils/explorer-json-jsonl/"
+  },
+  "organize": {
+    "title": "Organiser les pages d’un PDF",
+    "url": "https://filepico.com/outils/organiser-pages-pdf/"
+  },
+  "merge": {
+    "title": "Fusionner des PDF",
+    "url": "https://filepico.com/outils/fusionner-pdf/"
+  },
+  "split": {
+    "title": "Séparer un PDF en deux fichiers",
+    "url": "https://filepico.com/outils/separer-pdf/"
+  },
+  "extract": {
+    "title": "Extraire des pages d’un PDF",
+    "url": "https://filepico.com/outils/extraire-pages-pdf/"
+  },
+  "remove": {
+    "title": "Supprimer des pages d’un PDF",
+    "url": "https://filepico.com/outils/supprimer-pages-pdf/"
+  },
+  "rotate": {
+    "title": "Tourner les pages d’un PDF",
+    "url": "https://filepico.com/outils/tourner-pages-pdf/"
+  },
+  "perpage": {
+    "title": "Séparer un PDF en un fichier par page",
+    "url": "https://filepico.com/outils/un-pdf-par-page/"
+  },
+  "spread": {
+    "title": "Découper les doubles pages d’un PDF",
+    "url": "https://filepico.com/outils/decouper-pages-pdf/"
+  },
+  "tickets": {
+    "title": "Séparer les tickets de caisse d’un scan",
+    "url": "https://filepico.com/outils/separer-tickets-caisse/"
+  },
+  "imagepdf": {
+    "title": "Convertir des images JPG ou PNG en PDF",
+    "url": "https://filepico.com/outils/images-vers-pdf/"
+  },
+  "pdfimages": {
+    "title": "Convertir des pages PDF en JPG ou PNG",
+    "url": "https://filepico.com/outils/pdf-vers-images/"
+  },
+  "resizeimages": {
+    "title": "Redimensionner des images JPG ou PNG",
+    "url": "https://filepico.com/outils/redimensionner-images/"
+  },
+  "convertimages": {
+    "title": "Convertir des images JPG en PNG ou PNG en JPG",
+    "url": "https://filepico.com/outils/convertir-images/"
+  }
+}
