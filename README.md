@@ -2,6 +2,10 @@
 
 **20 free browser tools · 7 languages · files stay on your device**
 
+**[FilePico for AI](https://filepico.com/en/ai/)** · Installation, supported clients and privacy
+
+[Français](https://filepico.com/ia/) · [English](https://filepico.com/en/ai/) · [Español](https://filepico.com/es/ia/) · [Română](https://filepico.com/ro/ia/) · [Srpski](https://filepico.com/sr/ai/) · [Hrvatski](https://filepico.com/hr/ai/) · [Nederlands](https://filepico.com/nl/ai/)
+
 Choose a client below. Ask for a tool, follow its localized link, select files **in the browser panel only** and save a local copy. Don't attach files to chat. The Studio MCP server generates links locally using Node.js 22+ without dependencies. Only a language is accepted as input. FilePico needs internet to load its website and processing libraries. The AI client handles chat messages under its own policies. No FilePico account, API key or payment is required.
 
 ## Installation
