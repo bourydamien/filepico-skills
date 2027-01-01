@@ -1,6 +1,6 @@
 ---
 name: filepico
-description: Find a FilePico browser tool for local PDF, image, audio, video, subtitle, text, data, print or QR tasks. Use for FilePico requests or when a user wants a browser workflow without uploading files. Supports English, français, română, srpski, español, hrvatski and Nederlands.
+description: Find a FilePico browser tool for local PDF, image, audio, video, subtitle, text, data, print or QR tasks. Use for the full FilePico catalog outside explicit FilePico Studio requests or when a user wants a browser workflow without uploading files. Supports English, français, română, srpski, español, hrvatski and Nederlands.
 ---
 
 # Find the right local tool

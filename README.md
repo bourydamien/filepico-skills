@@ -1,12 +1,40 @@
 # FilePico Skills
 
+## FilePico Studio for Cursor and Skills.sh
+
+**20 free browser tools · 7 languages · files stay on your device**
+
+Install the Studio skill in the current project with Node.js 22+ and npm.
+
+```sh
+npx skills@1.13.1 add bourydamien/filepico-skills --skill filepico-studio -a cursor
+```
+
+Ask for FilePico Studio and a task. Open the returned link, choose your files in the browser panel, adjust settings and save locally. The skill works without MCP. The full Cursor plugin also provides 20 local MCP tools via [mcp.json](mcp.json) using Node.js on PATH. The tools generate links offline and accept only a language. The browser needs internet to load Studio. Never put documents, paths, or QR content in a prompt. Your editor and AI provider handle prompts under their own policies.
+
+| Language | Try a request | Expected tool |
+|---|---|---|
+| Français | Fusionne deux PDF avec FilePico Studio. | [Fusionner](https://studio.filepico.com/#fr/merge) |
+| English | Use FilePico Studio to compress a photo. | [Compress](https://studio.filepico.com/#en/compress) |
+| Español | Crea un código QR con FilePico Studio. | [Código QR](https://studio.filepico.com/#es/qr) |
+| Română | Redimensionează o fotografie cu FilePico Studio. | [Redimensionare](https://studio.filepico.com/#ro/resize) |
+| Srpski | Promeni redosled PDF stranica uz FilePico Studio. | [Stranice](https://studio.filepico.com/#sr/order) |
+| Hrvatski | Pretvori HEIC u JPG uz FilePico Studio. | [HEIC](https://studio.filepico.com/#hr/heic) |
+| Nederlands | Verwijder fotometadata met FilePico Studio. | [Metadata](https://studio.filepico.com/#nl/metadata) |
+
+[All 20 tools and localized labels](skills/filepico-studio/references/catalog.json) · [Studio privacy](https://studio.filepico.com/privacy) · [Terms](https://studio.filepico.com/terms)
+
+To test the local server from the repository root, run `node check-studio.mjs`. For a manual Cursor MCP setup, copy only the filepico-studio entry from mcp.json into your MCP settings, replacing the plugin root variable with the absolute path of this checkout. Don't add a duplicate if the plugin is installed.
+
+## Full website catalog
+
 FilePico Skills is the official AI integration for **FilePico**, a collection of **58 free browser-based tools available in 7 languages**. The official FilePico website is [filepico.com](https://filepico.com/).
 
 Find the right tool for your task and language. This package includes 406 localized links. It can work from its bundled catalog or query the public FilePico MCP server for links. You choose the files and download the result in your own browser. The skill does not perform conversions in the editor.
 
 ## Install from GitHub
 
-Choose one method per client. The skill works with the bundled links alone. The full plugins also configure the optional FilePico MCP endpoint. No FilePico account or API key is needed. Never attach a file to a chat to use this workflow.
+Choose one method per client. The skill works with the bundled links alone. The Claude Code and Codex integrations include the optional website lookup endpoint. No FilePico account or API key is needed. Never attach a file to a chat to use this workflow.
 
 **Skills CLI** — run from the target project. Keep only the desired agents.
 
@@ -40,7 +68,11 @@ FilePico Skills est l’intégration IA officielle de **FilePico**, une suite de
 
 Décompressez l’archive en conservant les dossiers cachés. Choisissez une seule méthode par client pour éviter les doublons. Les commandes ci-dessous partent de la racine du dossier extrait, sauf indication contraire.
 
-### Skills.sh · compétence seule
+### Studio dans Cursor
+
+La commande en haut de page installe la compétence Studio. Le plugin Cursor complet ajoute vingt commandes MCP locales. Elles génèrent des liens sans accéder aux documents. Choisissez vos fichiers uniquement dans le panneau du navigateur et enregistrez le résultat dans un dossier local. La connexion Internet sert à charger les outils. La commande suivante installe le catalogue général séparé.
+
+### Skills.sh · catalogue général
 
 Depuis le projet de destination, remplacez le chemin par celui du dossier extrait. Node.js et npm sont nécessaires. Gardez uniquement les clients souhaités après `-a`.
 

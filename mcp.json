@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "filepico-studio": {
+      "command": "node",
+      "args": [
+        "${CURSOR_PLUGIN_ROOT}/skills/filepico-studio/scripts/studio.mjs",
+        "--stdio"
+      ]
+    }
+  }
+}

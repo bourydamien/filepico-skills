@@ -10,7 +10,7 @@ assert.equal(endpoint,'https://filepico.com/mcp');
 for(const app of ['claude','cursor','codex']){
  const p=json('.'+app+'-plugin/plugin.json');
  assert.equal(p.name,'filepico');
- if(app!=='claude'){assert.equal(p.skills,'./skills/');assert.equal(p.mcpServers,'./.mcp.json')}
+ if(app!=='claude'){assert.equal(p.skills,'./skills/');assert.equal(p.mcpServers,app==='cursor'?'./mcp.json':'./.mcp.json')}
 }
 for(const file of ['.agents/plugins/marketplace.json','.claude-plugin/marketplace.json'])assert.equal(json(file).plugins[0].name,'filepico');
 const root='skills/filepico/', skill=read(root+'SKILL.md');
