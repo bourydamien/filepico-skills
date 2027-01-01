@@ -20,7 +20,7 @@ function rpc(m){
  if(!Object.hasOwn(m,'id'))return;
  const p=m.params??{};
  switch(m.method){
- case 'initialize':return ok({protocolVersion:['2024-11-05','2025-03-26','2025-06-18','2025-11-25'].includes(p.protocolVersion)?p.protocolVersion:'2025-11-25',serverInfo:{name:'filepico-studio',version:'1.1.0'},capabilities:{tools:{listChanged:false}}});
+ case 'initialize':return ok({protocolVersion:['2024-11-05','2025-03-26','2025-06-18','2025-11-25'].includes(p.protocolVersion)?p.protocolVersion:'2025-11-25',serverInfo:{name:'filepico-studio',version:'1.2.0'},capabilities:{tools:{listChanged:false}}});
  case 'ping':return ok({});
  case 'tools/list':return ok({tools:list});
  case 'tools/call':{

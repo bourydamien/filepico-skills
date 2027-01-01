@@ -1,0 +1,169 @@
+{
+  "name": "filepico-studio",
+  "publisher": "filepico",
+  "displayName": "FilePico Studio",
+  "description": "%description%",
+  "version": "1.2.0",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "main": "./extension.js",
+  "extensionKind": [
+    "ui"
+  ],
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "pdf",
+    "images",
+    "qr",
+    "local"
+  ],
+  "homepage": "https://studio.filepico.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bourydamien/filepico-skills.git",
+    "directory": "editors/vscode"
+  },
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": {
+      "supported": true
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "filepico.pick",
+        "title": "%pick%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.compress",
+        "title": "%compress%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.resize",
+        "title": "%resize%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.convert",
+        "title": "%convert%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.webp",
+        "title": "%webp%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.metadata",
+        "title": "%metadata%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.crop",
+        "title": "%crop%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.watermark",
+        "title": "%watermark%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.collage",
+        "title": "%collage%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.redact",
+        "title": "%redact%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.stamp",
+        "title": "%stamp%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.merge",
+        "title": "%merge%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.extract",
+        "title": "%extract%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.delete",
+        "title": "%delete%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.order",
+        "title": "%order%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.imagespdf",
+        "title": "%imagespdf%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.render",
+        "title": "%render%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.sign",
+        "title": "%sign%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.qr",
+        "title": "%qr%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.clean",
+        "title": "%clean%",
+        "category": "FilePico"
+      },
+      {
+        "command": "filepico.heic",
+        "title": "%heic%",
+        "category": "FilePico"
+      }
+    ],
+    "configuration": {
+      "title": "FilePico",
+      "properties": {
+        "filepico.language": {
+          "type": "string",
+          "scope": "application",
+          "enum": [
+            "auto",
+            "en",
+            "fr",
+            "es",
+            "ro",
+            "sr",
+            "hr",
+            "nl"
+          ],
+          "default": "auto",
+          "description": "%language%"
+        }
+      }
+    }
+  }
+}

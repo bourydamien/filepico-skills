@@ -1,8 +1,11 @@
 {
   "mcpServers": {
-    "filepico": {
-      "type": "http",
-      "url": "https://filepico.com/mcp"
+    "filepico-studio": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/skills/filepico-studio/scripts/studio.mjs",
+        "--stdio"
+      ]
     }
   }
 }

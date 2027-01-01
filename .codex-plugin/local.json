@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "filepico-studio": {
+      "command": "node",
+      "cwd": "./",
+      "args": [
+        "./skills/filepico-studio/scripts/studio.mjs",
+        "--stdio"
+      ]
+    }
+  }
+}

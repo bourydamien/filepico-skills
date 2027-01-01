@@ -7,7 +7,7 @@ The skill provides navigation guidance. It can select a link from its bundled ca
 [Privacy](https://filepico.com/en/privacy/) · [Support](https://filepico.com/en/contact/) · [Website information](https://filepico.com/en/legal/)
 
 
-## FilePico Studio for Cursor
+## FilePico Studio for Antigravity, Codex, Claude Code, Cursor and VS Code
 
 The local Studio MCP server accepts a language and returns a fixed tool link. It reads only its bundled catalog. The Studio skill can use the same catalog without a server. Select files only in the browser. Internet access is needed to load the page and libraries. Save to a local destination and verify the exported copy. Drawn signatures are visual marks. Chat messages, synced folders and clipboard sharing are outside FilePico's control.
 

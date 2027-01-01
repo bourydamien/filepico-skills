@@ -7,10 +7,10 @@
     {
       "name": "filepico",
       "source": "./",
-      "description": "Find a browser tool for local file processing in seven languages."
+      "description": "Open 20 image, PDF and QR tools in seven languages. Select and process files locally in the browser."
     }
   ],
   "metadata": {
-    "description": "Find a browser tool for local file processing in seven languages."
+    "description": "Open 20 image, PDF and QR tools in seven languages. Select and process files locally in the browser."
   }
 }

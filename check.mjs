@@ -5,12 +5,12 @@ const read=p=>readFileSync(new URL(p,import.meta.url),'utf8');
 const json=p=>JSON.parse(read(p));
 const get=(url,...args)=>execFileSync('curl',['-fsSL','--max-time','25',...args,url],{encoding:'utf8'});
 const live=process.argv.includes('--live');
-const endpoint=json('.mcp.json').mcpServers.filepico.url;
+const endpoint=json('catalog-optional.json').mcpServers.filepico.url;
 assert.equal(endpoint,'https://filepico.com/mcp');
 for(const app of ['claude','cursor','codex']){
  const p=json('.'+app+'-plugin/plugin.json');
  assert.equal(p.name,'filepico');
- if(app!=='claude'){assert.equal(p.skills,'./skills/');assert.equal(p.mcpServers,app==='cursor'?'./mcp.json':'./.mcp.json')}
+ if(app!=='claude'){assert.equal(p.skills,'./skills/');assert.equal(p.mcpServers,app==='cursor'?'./mcp.json':'./.codex-plugin/local.json')}
 }
 for(const file of ['.agents/plugins/marketplace.json','.claude-plugin/marketplace.json'])assert.equal(json(file).plugins[0].name,'filepico');
 const root='skills/filepico/', skill=read(root+'SKILL.md');

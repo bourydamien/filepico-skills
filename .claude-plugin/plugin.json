@@ -1,7 +1,7 @@
 {
   "name": "filepico",
-  "version": "1.0.1",
-  "description": "Find a browser tool for local file processing in seven languages.",
+  "version": "1.2.0",
+  "description": "Open 20 image, PDF and QR tools in seven languages. Select and process files locally in the browser.",
   "author": {
     "name": "Damien Boury"
   },
